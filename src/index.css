@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Hide horizontal & vertical scrollbars but allow scroll */
+::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+
+html,
+body,
+#root {
+  overflow-x: hidden;
+  scrollbar-width: none;      /* Firefox */
+  -ms-overflow-style: none;   /* IE/Edge */
+}
